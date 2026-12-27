@@ -1,0 +1,36 @@
+# Private competition data and working artifacts
+/nfl-big-data-bowl-2027/
+/nfl-big-data-bowl-2027*.zip
+/Competition/
+/Competitor Research/
+/NFL_BDB_2027/
+/processed/
+/figures/
+/research/
+/submission/
+/notebooks/
+/social/
+/Big_Data_Bowl_2027_Research_Log.md
+/AGENTS.md
+
+# Root media, archives, and local notebooks
+/how-good-is-good-enough/
+/*.png
+/*.jpg
+/*.jpeg
+/*.mp4
+/*.pdf
+/*.zip
+/*.ipynb
+/phase1_1.py
+
+# Python and editor noise
+/.venv/
+/__pycache__/
+*.pyc
+/.mpl/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.parquet
